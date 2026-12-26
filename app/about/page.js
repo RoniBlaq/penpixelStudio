@@ -1,6 +1,35 @@
-
 import Image from "next/image";
 import Link from "next/link";
+
+// ABOUT PAGE SEO METADATA
+export const metadata = {
+  title: "About PenPixel Studio | Our Photography Story",
+
+  description:
+    "Discover the story behind PenPixel Studio, our passion for preserving meaningful moments, and our approach to wedding, portrait, event and commercial photography in Abeokuta, Lagos and across Nigeria.",
+
+  alternates: {
+    canonical: "/about",
+  },
+
+  openGraph: {
+    title: "About PenPixel Studio | Our Photography Story",
+
+    description:
+      "Learn about PenPixel Studio and our passion for capturing weddings, portraits, events and meaningful moments across Nigeria.",
+
+    url: "/about",
+    siteName: "PenPixel Studio",
+    type: "website",
+
+    images: [
+      {
+        url: "/images/pixel34.JPG",
+        alt: "Professional photography by PenPixel Studio",
+      },
+    ],
+  },
+};
 
 const values = [
   {
@@ -96,15 +125,17 @@ export default function AboutPage() {
 
           <div className="relative mx-auto w-full max-w-xl">
             <div className="absolute -bottom-4 -left-4 h-2/3 w-2/3 border border-[#a87945]/50 sm:-bottom-6 sm:-left-6" />
+
             <Image
               src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=85"
-              alt="Camera representing the art of photography"
+              alt="Camera representing professional photography and the art of capturing moments"
               width={1200}
               height={1500}
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="relative h-[380px] w-full object-cover sm:h-[520px]"
               priority
             />
+
             <p className="absolute -bottom-7 right-0 max-w-[250px] bg-[#e9dfd1] px-5 py-4 text-sm italic leading-6 text-[#51483f] sm:-right-5">
               &ldquo;A moment may pass, but its memory can stay with us.&rdquo;
             </p>
@@ -257,6 +288,7 @@ export default function AboutPage() {
               <p className="font-serif text-2xl italic text-[#e3bc8d]">
                 Sodiya K.O.
               </p>
+
               <p className="mt-2 text-xs uppercase tracking-[0.2em] text-white/50">
                 Founder, PenPixel Studio
               </p>
@@ -266,12 +298,13 @@ export default function AboutPage() {
           <div>
             <Image
               src="/images/brandowner.jpeg"
-              alt="Photographer preparing to capture a moment"
+              alt="Sodiya K.O., founder of PenPixel Studio"
               width={1200}
               height={1000}
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="h-[350px] w-full object-cover sm:h-[500px]"
             />
+
             <p className="mt-4 text-sm leading-6 text-white/50">
               Photography is an opportunity to preserve the moments that
               make each story unique.
@@ -306,6 +339,14 @@ export default function AboutPage() {
                 The goal is to create images you can look back on and
                 appreciate for what they represent.
               </p>
+
+              {/* Location and service area */}
+              <p className="mt-5 text-base leading-8 text-[#625e58]">
+                Based in Lagos & Abeokuta, PenPixel Studio also serves clients in
+                other parts of Nigeria, bringing professional
+                photography services to individuals, families, businesses,
+                and organisations wherever their stories need to be captured.
+              </p>
             </div>
 
             <div className="border-t border-[#191919]/15 pt-8 lg:pt-2">
@@ -327,6 +368,7 @@ export default function AboutPage() {
                     <span className="pt-1 text-xs font-semibold text-[#a87945]">
                       0{index + 1}
                     </span>
+
                     <p className="text-sm font-medium leading-6 sm:text-base">
                       {type}
                     </p>

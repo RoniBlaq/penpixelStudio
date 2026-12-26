@@ -201,76 +201,150 @@ className="text-sm text-neutral-600 transition hover:text-[#a87945]" >
               </div>
               )} 
               </header> 
-{/* HERO */} 
-<section id="home" className="relative scroll-mt-20 overflow-hidden bg-[#211f1c] text-white" >
+{/* HERO */}
+<section
+  id="home"
+  className="relative scroll-mt-20 overflow-hidden bg-[#211f1c] text-white"
+>
   <div className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-[#a77c48]/10 blur-[120px]" />
+
   <div className="pointer-events-none absolute bottom-0 right-0 h-80 w-80 rounded-full bg-[#a77c48]/10 blur-[110px]" />
-    <div className="relative mx-auto grid max-w-[1440px] items-center gap-12 px-5 pb-12 pt-16 sm:px-8 sm:pb-16 sm:pt-20 lg:min-h-[700px] lg:grid-cols-2 lg:gap-14 lg:px-14 lg:py-20">
-    <div className="relative z-10 max-w-xl"> 
+
+  <div className="relative mx-auto grid max-w-[1440px] items-center gap-12 px-5 pb-12 pt-16 sm:px-8 sm:pb-16 sm:pt-20 lg:min-h-[700px] lg:grid-cols-2 lg:gap-14 lg:px-14 lg:py-20">
+
+    <div className="relative z-10 max-w-xl">
+
       <div className="mb-8 flex items-center gap-3">
-      <span className="h-px w-10 bg-[#e3bc8d]" />
-      <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-[#e3bc8d] sm:text-xs">
-        Photography · Stories · Art
+        <span className="h-px w-10 bg-[#e3bc8d]" />
+
+        <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-[#e3bc8d] sm:text-xs">
+          Photography · Stories · Art
         </p>
-          </div> 
-          <h1 className="text-[clamp(3.5rem,7vw,6.7rem)] font-light leading-[0.98] tracking-[-0.06em]"> 
-          Every frame. <br /> 
-          <span className="font-serif italic text-[#e3bc8d]">
+      </div>
+
+      <h1 className="text-[clamp(3.5rem,7vw,6.7rem)] font-light leading-[0.98] tracking-[-0.06em]">
+        Every frame. <br />
+        <span className="font-serif italic text-[#e3bc8d]">
           A lasting
-            </span>
-            <br /> 
-            story. 
-            </h1> 
-            <p className="mt-7 max-w-md text-sm leading-8 text-white/65 sm:text-base">
-              We capture the people, places, and moments that deserve to be remembered.From weddings portraits to corporate engagements, events and commercial photography, we create meaningful images with intention. Based in Abeokuta and Lagos and serving other parts of Nigeria,PenPixel Studio brings every story to life through thoughtful photography.
-              </p>
-               <div className="mt-9 flex flex-wrap items-center gap-4"> 
-              <a href="/portfolio" className="group inline-flex items-center gap-5 bg-[#e3bc8d] px-6 py-4 text-[10px] font-bold uppercase tracking-[0.17em] text-[#211f1c] transition hover:bg-white sm:px-7 sm:text-xs" >
-                Explore our work <span className="text-lg transition-transform group-hover:translate-x-1"> ←</span>
-                </a>
-                  <a href="/book" className="border-b border-white/35 pb-2 text-xs font-medium text-white/80 transition hover:border-[#e3bc8d] hover:text-[#e3bc8d]" > 
-                  Plan your session </a>
-                  </div>        
-          <div className="mt-12 flex items-center gap-4 border-t border-white/10 pt-6 sm:mt-16">
-          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#e3bc8d]/50 font-serif text-xl italic text-[#e3bc8d]"> P.
-            </div>
-            <div>
-              <p className="text-xs font-medium tracking-wide text-white/90">
-              PenPixel Studio </p>
-                <p className="mt-1 text-[10px] uppercase tracking-[0.2em] text-white/45">
-                Lagos, Nigeria · Available worldwide </p>
-                  </div> 
-                  </div>
-                  </div> 
-                  {/* Clickable hero photograph */} 
-                  <a href="/portfolio" aria-label="Explore the PenPixel Studio portfolio"
-                    className="group relative mx-auto block w-full max-w-[510px] lg:justify-self-end" > 
-                    <div className="absolute -inset-5 rounded-[48%_48%_12px_12px] border border-[#e3bc8d]/20 sm:-inset-7" />
-                      <div className="relative mx-auto h-[430px] w-full max-w-[330px] overflow-hidden rounded-t-[48%] rounded-b-[10px] bg-[#494037] shadow-[0_30px_100px_rgba(0,0,0,0.35)] sm:h-[540px] sm:max-w-[390px] lg:h-[600px] lg:max-w-[430px]">
-                        <div role="img" aria-label="Editorial wedding photography" className="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-[1.05]"
-                        style={{ backgroundImage: "url('/images/pixel34.JPG')", }}
-                          /> 
-                          <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/5" />
-                          <div className="absolute bottom-6 left-5 right-5 flex items-end justify-between sm:bottom-8 sm:left-7 sm:right-7">
-                            <div>
-                            <p className="text-[9px] uppercase tracking-[0.28em] text-[#e3bc8d]">
-                              The art of remembering </p>
-                              <p className="mt-2 font-serif text-xl italic text-white sm:text-2xl"> Moments that matter.
-                                </p>
-                                </div>
-                                  <span className="flex h-10 w-10 items-center justify-center rounded-full border border-white/50 text-lg text-white transition group-hover:border-[#e3bc8d] group-hover:bg-[#e3bc8d] group-hover:text-[#191919]"> ← </span> 
-                                  </div>
-                                  </div> 
-                                  <div className="absolute -left-2 top-[20%] flex items-center gap-3 border border-white/10 bg-[#292622]/95 px-3 py-3 shadow-xl sm:-left-10 sm:px-4">
-                                    <span className="h-2 w-2 rounded-full bg-[#e3bc8d]" />
-                                    <div>
-                                      <p className="text-[9px] uppercase tracking-[0.17em] text-white/90"> Crafted with intention </p>
-                                      <p className="mt-1 text-[9px] text-white/45"> Every detail matters </p>
-                                        </div> 
-                                        </div>
-                                        </a> 
-                                        </div> 
-                                        </section> 
+        </span>
+        <br />
+        story.
+      </h1>
+
+      <h2 className="mt-6 max-w-lg font-serif text-xl leading-relaxed text-[#e3bc8d] sm:text-2xl">
+        Professional Photography Services Across Nigeria
+      </h2>
+
+      <p className="mt-5 max-w-2xl text-sm leading-8 text-white/65 sm:text-base">
+        We capture the people, places, and moments that deserve to be
+        remembered. From weddings and portraits to corporate engagements,
+        events, and commercial photography, we create meaningful images
+        with intention. Based in Abeokuta and serving Lagos and other
+        parts of Nigeria, PenPixel Studio brings every story to life
+        through thoughtful photography.
+      </p>
+
+      <div className="mt-9 flex flex-wrap items-center gap-4">
+
+        <a
+          href="/portfolio"
+          className="group inline-flex items-center gap-5 bg-[#e3bc8d] px-6 py-4 text-[10px] font-bold uppercase tracking-[0.17em] text-[#211f1c] transition hover:bg-white sm:px-7 sm:text-xs"
+        >
+          Explore our work
+          <span className="text-lg transition-transform group-hover:translate-x-1">
+            ←
+          </span>
+        </a>
+
+        <a
+          href="/book"
+          className="border-b border-white/35 pb-2 text-xs font-medium text-white/80 transition hover:border-[#e3bc8d] hover:text-[#e3bc8d]"
+        >
+          Plan your session
+        </a>
+
+      </div>
+
+      <div className="mt-12 flex items-center gap-4 border-t border-white/10 pt-6 sm:mt-16">
+
+        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#e3bc8d]/50 font-serif text-xl italic text-[#e3bc8d]">
+          P.
+        </div>
+
+        <div>
+          <p className="text-xs font-medium tracking-wide text-white/90">
+            PenPixel Studio
+          </p>
+
+          <p className="mt-1 text-[10px] uppercase tracking-[0.2em] text-white/45">
+            Abeokuta & Lagos, Nigeria · Serving Nationwide
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+    {/* Clickable hero photograph */}
+    <a
+      href="/portfolio"
+      aria-label="Explore the PenPixel Studio photography portfolio"
+      className="group relative mx-auto block w-full max-w-[510px] lg:justify-self-end"
+    >
+
+      <div className="absolute -inset-5 rounded-[48%_48%_12px_12px] border border-[#e3bc8d]/20 sm:-inset-7" />
+
+      <div className="relative mx-auto h-[430px] w-full max-w-[330px] overflow-hidden rounded-t-[48%] rounded-b-[10px] bg-[#494037] shadow-[0_30px_100px_rgba(0,0,0,0.35)] sm:h-[540px] sm:max-w-[390px] lg:h-[600px] lg:max-w-[430px]">
+
+        <div
+          role="img"
+          aria-label="Editorial wedding photography by PenPixel Studio"
+          className="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-[1.05]"
+          style={{
+            backgroundImage: "url('/images/pixel34.JPG')",
+          }}
+        />
+
+        <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/5" />
+
+        <div className="absolute bottom-6 left-5 right-5 flex items-end justify-between sm:bottom-8 sm:left-7 sm:right-7">
+
+          <div>
+            <p className="text-[9px] uppercase tracking-[0.28em] text-[#e3bc8d]">
+              The art of remembering
+            </p>
+
+            <p className="mt-2 font-serif text-xl italic text-white sm:text-2xl">
+              Moments that matter.
+            </p>
+          </div>
+
+          <span className="flex h-10 w-10 items-center justify-center rounded-full border border-white/50 text-lg text-white transition group-hover:border-[#e3bc8d] group-hover:bg-[#e3bc8d] group-hover:text-[#191919]">
+            ←
+          </span>
+
+        </div>
+      </div>
+
+      <div className="absolute -left-2 top-[20%] flex items-center gap-3 border border-white/10 bg-[#292622]/95 px-3 py-3 shadow-xl sm:-left-10 sm:px-4">
+
+        <span className="h-2 w-2 rounded-full bg-[#e3bc8d]" />
+
+        <div>
+          <p className="text-[9px] uppercase tracking-[0.17em] text-white/90">
+            Crafted with intention
+          </p>
+
+          <p className="mt-1 text-[9px] text-white/45">
+            Every detail matters
+          </p>
+        </div>
+
+      </div>
+
+    </a>
+  </div>
+</section>
+                                  
    {/* PORTFOLIO */} 
       <section id="portfolio"
         className="mx-auto max-w-7xl scroll-mt-20 px-5 py-20 sm:px-8 lg:px-12 lg:py-28" > 

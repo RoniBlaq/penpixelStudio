@@ -177,10 +177,11 @@ export default function ServicesPage() {
             </span>
           </h1>
 
-          <p className="mt-7 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
-            From once-in-a-lifetime celebrations to the everyday moments
-            worth remembering, we create photographs that help your
-            memories live on.
+         <p className="mt-7 max-w-2xl text-base leading-8 text-white/70 sm:text-lg">
+            From wedding and portrait photography to birthdays, maternity,
+            graduations, special events and commercial photography, PenPixel
+            Studio captures meaningful moments with care. Based in Abeokuta,
+            we serve clients in Lagos and other parts of Nigeria.
           </p>
 
           <Link
@@ -203,12 +204,12 @@ export default function ServicesPage() {
               Photography for the moments that matter.
             </h2>
           </div>
-
-          <p className="max-w-xl text-sm leading-7 text-[#68635d] sm:text-base md:justify-self-end">
-            Every session is an opportunity to tell a story. Explore our
-            photography services and find the right fit for your occasion,
-            personality, or business.
-          </p>
+            <p className="max-w-xl text-sm leading-7 text-[#68635d] sm:text-base md:justify-self-end">
+              Every session is an opportunity to tell a story. Explore our
+              professional photography services in Abeokuta, Lagos and across
+              Nigeria, and find the right fit for your occasion, personality,
+              family or business.
+            </p>
         </div>
       </section>
 

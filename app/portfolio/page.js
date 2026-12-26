@@ -96,10 +96,13 @@ export default function PortfolioPage() {
             </span>
           </h1>
 
-          <p className="mt-7 max-w-xl text-sm leading-8 text-white/65 sm:text-base">
-            Explore our collection of photographs, discover styles you
-            love, and find inspiration for your own special moments.
-          </p>
+        <p className="mt-7 max-w-xl text-sm leading-8 text-white/65 sm:text-base">
+          Explore wedding photography, portraits, birthdays, maternity,
+          graduations, special events and commercial photography by
+          PenPixel Studio. Discover meaningful images captured in
+          Abeokuta, Lagos and across Nigeria, and find inspiration
+          for your own special moments.
+           </p>
         </div>
       </section>
 

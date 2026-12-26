@@ -65,7 +65,12 @@ export const metadata = {
 
   description:
     "PenPixel Studio offers professional wedding, portrait, event and commercial photography in Abeokuta, Lagos and across Nigeria. PenPixel Multimedia — Home of PenPixel Studio.",
+       
+     verification: {
+    google:"W_xPWShKgQvYJSIJ0eMfXridRvodYkMX3qKvVsjOkAY",
+  },
 
+    // <meta name="google-site-verification" content="W_xPWShKgQvYJSIJ0eMfXridRvodYkMX3qKvVsjOkAY" />
   applicationName: "PenPixel Studio",
 
   creator: "PenPixel Multimedia",
