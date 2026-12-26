@@ -222,8 +222,9 @@ className="text-sm text-neutral-600 transition hover:text-[#a87945]" >
             story. 
             </h1> 
             <p className="mt-7 max-w-md text-sm leading-8 text-white/65 sm:text-base">
-              We capture the people, places, and moments that deserve to be remembered. Thoughtful photography, created with intention.
-              </p> <div className="mt-9 flex flex-wrap items-center gap-4"> 
+              We capture the people, places, and moments that deserve to be remembered.From weddings portraits to corporate engagements, events and commercial photography, we create meaningful images with intention. Based in Abeokuta and Lagos and serving other parts of Nigeria,PenPixel Studio brings every story to life through thoughtful photography.
+              </p>
+               <div className="mt-9 flex flex-wrap items-center gap-4"> 
               <a href="/portfolio" className="group inline-flex items-center gap-5 bg-[#e3bc8d] px-6 py-4 text-[10px] font-bold uppercase tracking-[0.17em] text-[#211f1c] transition hover:bg-white sm:px-7 sm:text-xs" >
                 Explore our work <span className="text-lg transition-transform group-hover:translate-x-1"> ←</span>
                 </a>
