@@ -29,7 +29,7 @@ const structuredData = {
       name: "PenPixel Multimedia",
       url: siteUrl,
       description:
-        "PenPixel Multimedia — Home of PenPixel Studio. A creative business offering photography and multimedia services.",
+        "PenPixel Multimedia — Home of PenPixel Studio. A creative business offering photography, cinematography and multimedia production services.",
       sameAs: socialProfiles,
       brand: {
         "@type": "Brand",
@@ -37,7 +37,7 @@ const structuredData = {
         name: "PenPixel Studio",
         url: siteUrl,
         description:
-          "PenPixel Studio offers professional wedding, portrait, event and commercial photography in Abeokuta, Lagos and across Nigeria.",
+          "PenPixel Studio provides professional photography and media production services, including wedding, portrait, event and commercial photography, in Abeokuta, Lagos and across Nigeria.",
       },
     },
     {
@@ -46,7 +46,7 @@ const structuredData = {
       url: siteUrl,
       name: "PenPixel Studio",
       description:
-        "Professional photography services across Nigeria by PenPixel Studio.",
+        "Professional photography, cinematography and media production services in Abeokuta, Lagos and across Nigeria.",
       publisher: {
         "@id": `${siteUrl}/#organization`,
       },
@@ -59,18 +59,18 @@ export const metadata = {
   metadataBase: new URL(siteUrl),
 
   title: {
-    default: "PenPixel Studio | Professional Photography Across Nigeria",
+    default:
+      "PenPixel Studio | Photography & Media Production Across Nigeria",
     template: "%s | PenPixel Studio",
   },
 
   description:
-    "PenPixel Studio offers professional wedding, portrait, event and commercial photography in Abeokuta, Lagos and across Nigeria. PenPixel Multimedia — Home of PenPixel Studio.",
-       
-     verification: {
-    google:"W_xPWShKgQvYJSIJ0eMfXridRvodYkMX3qKvVsjOkAY",
+    "PenPixel Studio provides professional photography and media production services, including cinematography, wedding, portrait, event and commercial photography in Abeokuta, Lagos and across Nigeria. PenPixel Multimedia — Home of PenPixel Studio.",
+
+  verification: {
+    google: "W_xPWShKgQvYJSIJ0eMfXridRvodYkMX3qKvVsjOkAY",
   },
 
-    // <meta name="google-site-verification" content="W_xPWShKgQvYJSIJ0eMfXridRvodYkMX3qKvVsjOkAY" />
   applicationName: "PenPixel Studio",
 
   creator: "PenPixel Multimedia",
@@ -81,6 +81,8 @@ export const metadata = {
     "PenPixel Studio",
     "PenPixel Multimedia",
     "professional photography Nigeria",
+    "media production Nigeria",
+    "cinematography Nigeria",
     "wedding photography Nigeria",
     "portrait photography Abeokuta",
     "event photography Lagos",
@@ -88,6 +90,8 @@ export const metadata = {
     "photographer in Abeokuta",
     "photographer in Lagos",
     "photography services Nigeria",
+    "professional cinematography",
+    "photography and media production",
   ],
 
   robots: {
@@ -103,15 +107,16 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "PenPixel Studio | Professional Photography Across Nigeria",
+    title:
+      "PenPixel Studio | Photography & Media Production Across Nigeria",
     description:
-      "Discover professional wedding, portrait, event and commercial photography by PenPixel Studio. PenPixel Multimedia — Home of PenPixel Studio.",
+      "Discover professional photography, cinematography and media production services by PenPixel Studio. Serving Abeokuta, Lagos and other parts of Nigeria.",
     url: siteUrl,
     siteName: "PenPixel Studio",
     images: [
       {
         url: "/images/pixel34.JPG",
-        alt: "Professional photography by PenPixel Studio",
+        alt: "Professional photography and media production by PenPixel Studio",
       },
     ],
     locale: "en_NG",
@@ -120,9 +125,10 @@ export const metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "PenPixel Studio | Professional Photography Across Nigeria",
+    title:
+      "PenPixel Studio | Photography & Media Production Across Nigeria",
     description:
-      "Professional wedding, portrait, event and commercial photography in Abeokuta, Lagos and across Nigeria.",
+      "Professional photography, cinematography and media production in Abeokuta, Lagos and across Nigeria.",
     images: ["/images/pixel34.JPG"],
   },
 };

@@ -236,14 +236,13 @@ className="text-sm text-neutral-600 transition hover:text-[#a87945]" >
       </h2>
 
       <p className="mt-5 max-w-2xl text-sm leading-8 text-white/65 sm:text-base">
-        We capture the people, places, and moments that deserve to be
-        remembered. From weddings and portraits to corporate engagements,
-        events, and commercial photography, we create meaningful images
-        with intention. Based in Abeokuta and serving Lagos and other
-        parts of Nigeria, PenPixel Studio brings every story to life
-        through thoughtful photography.
-      </p>
-
+          PenPixel Studio provides professional photography and media
+          production services, including photography and cinematography.
+          From weddings and portraits to corporate engagements, events,
+          and commercial projects, we capture meaningful stories with
+          creativity and intention. Based in Abeokuta, Lagos and serving 
+           other parts of Nigeria, we bring every story to life.
+        </p>
       <div className="mt-9 flex flex-wrap items-center gap-4">
 
         <a
@@ -408,7 +407,15 @@ className="text-sm text-neutral-600 transition hover:text-[#a87945]" >
         <h2 className="mt-4 text-3xl font-light tracking-tight sm:text-5xl"> 
         Professional engagements.
         </h2> 
-        <p className="mt-5 text-sm leading-7 text-neutral-600"> A look at selected business meetings, training engagements and professional events captured by PenPixel Studio. </p>
+       <p className="mt-5 text-sm leading-7 text-neutral-600">
+          PenPixel Studio has provided photography coverage for corporate
+          engagements, professional meetings and training events involving
+          organisations such as the Nigerian-Belgian Chamber of Commerce,
+          Andersen Nigeria and the Nigerian Council of Registered Insurance
+          Brokers (NCRIB). Our experience reflects our commitment to
+          documenting professional gatherings with creativity and attention
+          to detail.
+        </p>
           </div>
           <div className="mt-12 space-y-14"> 
           {engagements.map((event) => (
@@ -466,6 +473,45 @@ className="text-sm text-neutral-600 transition hover:text-[#a87945]" >
                                                         </div> 
                                                         </div> 
                                                         </section>
+
+        {/* ORGANISATIONS WE'VE WORKED WITH */}
+<section className="bg-[#f8f6f2] px-5 py-16 sm:px-8 sm:py-20 lg:px-12">
+  <div className="mx-auto max-w-7xl">
+    <div className="text-center">
+      <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[#a87945]">
+        Professional experience
+      </p>
+
+      <h2 className="mt-4 text-3xl font-light tracking-tight sm:text-4xl">
+        Organisations we&apos;ve worked with.
+      </h2>
+
+      <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-neutral-600">
+        We value every opportunity to work with organisations
+        and document professional engagements through thoughtful
+        photography and media production.
+      </p>
+    </div>
+
+    <div className="mt-10 grid gap-4 sm:grid-cols-3">
+      {[
+      "Nigerian Council of Registered Insurance Brokers (NCRIB)",
+      "Nigerian-Belgian Chamber of Commerce",
+      "Andersen Nigeria",
+    ].map((organisation) => (
+        <div
+          key={organisation}
+          className="flex min-h-28 items-center justify-center border border-[#e8e1d7] bg-white p-6 text-center"
+        >
+          <h3 className="text-base font-medium tracking-wide text-[#292622] sm:text-lg">
+            {organisation}
+          </h3>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
      {/* SERVICES */}
   <section id="services" className="scroll-mt-20 bg-[#f8f6f2] px-5 py-20 sm:px-8 sm:py-24 lg:px-12 lg:py-32" >
     <div className="mx-auto max-w-7xl">

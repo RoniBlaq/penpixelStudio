@@ -262,7 +262,7 @@ export default function AboutPage() {
               </p>
 
               <p>
-                Founded by Sodiya K.O., PenPixel Studio is led by an
+                Founded by Sodiya Kareem Olamilekan., PenPixel Studio is led by an
                 experienced photography professional with an all-round
                 approach to photography. The studio serves different
                 photographic needs, recognising that every occasion brings
